@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir -p /Users/HuongDaisy/Documents/ga/.claude/skills)"
+    ],
+    "additionalDirectories": [
+      "/Users/HuongDaisy/Documents/ga/.claude"
+    ]
+  }
+}
